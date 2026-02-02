@@ -1,0 +1,1 @@
+aqui debe de ir la arquitectura del proyecto
